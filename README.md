@@ -110,6 +110,7 @@ This project was developed as a college project to demonstrate Java Swing GUI de
 ## Author
 
 **Priya Kanojiya**
+**& Priyansh Chitransh**
 
 ## Repository
 
